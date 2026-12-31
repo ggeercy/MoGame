@@ -614,19 +614,7 @@ a:hover {
   max-width: 650px;
   margin: 0 auto;
 }
-.hero .bg {
-  background-color: #d83f87;
-  background-image: url(../images/hero/hero-bg.png);
-  background-repeat: no-repeat;
-  background-position: center center;
-  position: relative;
-  background-size: cover;
-  min-height: 90vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-}
+
 @media screen and (max-width: 767px) {
   .hero .bg {
     min-height: 60vh;
@@ -824,29 +812,7 @@ a:hover {
   height: 390px;
   z-index: 1;
 }
-.streamer:after {
-  left: 0;
-  bottom: 0;
-  background-image: url(../images/top-player/bottom-shap.png);
-}
-.streamer:before {
-  left: 0;
-  top: 0;
-  background-image: url(../images/top-player/top-shap.png);
-}
-.streamer .bg-pic {
-  background-color: #d83f87;
-  background-image: url(../images/top-player/stream-bg.png);
-  background-repeat: no-repeat;
-  background-position: center center;
-  position: relative;
-  background-size: cover;
-  min-height: 90vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-}
+
 .streamer .bg-pic:before {
   content: '';
   width: 100%;
@@ -1063,28 +1029,7 @@ a:hover {
 .faq .accordion-item .accordion-button::after {
   color: #ffffff;
 }
-.faq .accordion-item .accordion-button::after {
-  flex-shrink: 0;
-  width: 20px;
-  height: 20px;
-  content: '';
-  background-image: url(../images/icons/arrow-minus.png);
-  background-repeat: no-repeat;
-  background-size: 20px;
-  position: absolute;
-  right: 30px;
-  transition: all ease 0.3s;
-}
-.faq .accordion-item .accordion-button.collapsed::after {
-  width: 20px;
-  height: 20px;
-  content: '';
-  background-image: url(../images/icons/arrow-plus.png);
-  background-repeat: no-repeat;
-  background-size: 20px;
-  transform: rotate(-90deg);
-  transition: all ease 0.3s;
-}
+
 .faq .accordion-item .accordion-body {
   padding: 0 20px;
 }
@@ -1093,19 +1038,6 @@ a:hover {
   padding: 20px 0;
 }
 
-.contact {
-  background-color: #d83f87;
-  background-image: url(../images/section/support-bg.png);
-  background-repeat: no-repeat;
-  background-position: center center;
-  position: relative;
-  background-size: cover;
-  min-height: 90vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-}
 .contact:before {
   content: '';
   width: 100%;
