@@ -1,0 +1,268 @@
+@use 'var' as vars;
+@use 'mixin';
+
+.svg-sprt {
+    width: 1em;
+    height: 1em;
+    vertical-align: -.125em;
+    fill: currentcolor;
+}
+
+nav {
+    position: relative;
+
+    @media screen and (max-width:vars.$break-medium) {
+        .navbar-brand {
+            width: 60%;
+        }
+    }
+
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+
+    .dropdown {
+
+        button {
+            color: inherit;
+            box-shadow: none;
+            background: vars.$theme-accent-three;
+            padding: 0.25rem 0.5rem;
+            border-radius: vars.$theme-border-radius;
+
+            &:hover {
+                background-color: vars.$theme-accent-two;
+            }
+
+            &.dropdown-toggle {
+                &::after {
+                    display: none;
+                }
+            }
+        }
+
+        .dropdown-menu {
+            width: auto;
+            border-radius: 0;
+            padding: 0;
+            min-width: 36px;
+            border-radius: vars.$theme-border-radius;
+            z-index: 2;
+
+            li {
+                width: auto;
+                margin: 0;
+
+                .dropdown-item {
+                    width: auto;
+                    margin: 0;
+                    padding: 0.5rem;
+                    min-width: 36px;
+                    justify-content: center;
+
+                    &:active,
+                    &.active {
+                        background-color: vars.$theme-accent-two;
+                    }
+                }
+            }
+
+
+        }
+    }
+}
+
+// scss dark color mode
+[data-bs-theme=dark] {
+    body {
+        background-color: vars.$theme-accent-one;
+    }
+
+    .header {
+        background-color: vars.$theme-accent-one;
+
+        .navbar-nav {
+            .nav-item {
+                .nav-link {
+                    color: vars.$theme-color-white;
+                }
+
+                .dropdown-menu {
+                    background-color: vars.$theme-accent-one;
+                    @include mixin.theme-shadow;
+
+                    .dropdown-item {
+                        color: vars.$theme-color-white;
+                    }
+
+                }
+            }
+        }
+    }
+
+    .hero {
+        &::before {
+            background: linear-gradient(270deg, rgba(vars.$theme-secondary-color, 1) 0%, rgba(vars.$theme-accent-one, 0.85) 100%);
+        }
+    }
+
+    .experience {
+
+        .step-card {
+            &:before {
+                background: rgba(vars.$theme-primary-color, 0.2);
+            }
+        }
+    }
+
+    .footer {
+
+        h1,
+        h2,
+        h3 {
+            color: vars.$theme-color-white;
+        }
+
+        p {
+            color: vars.$theme-accent-two;
+        }
+
+
+    }
+
+    .contact {
+
+        &:before {
+            background: rgba(vars.$theme-accent-one, 0.77);
+
+        }
+    }
+
+}
+
+// scss light color mode
+[data-bs-theme=light] {
+    .switch .dropdown button {
+        color: vars.$theme-accent-one;
+    }
+
+    .header {
+        background-color: vars.$theme-color-white;
+
+        .navbar-nav {
+            .nav-item {
+                .nav-link {
+                    color: vars.$theme-accent-one;
+                }
+            }
+        }
+    }
+
+    .hero {
+
+        &::before,
+        &::after {
+            background: linear-gradient(270deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.5) 100%);
+        }
+
+        .bg {
+            &:before {
+                background: rgba(vars.$theme-bg, 0.8);
+            }
+        }
+
+        .animate-charcter {
+            background-image: linear-gradient(-225deg, vars.$theme-accent-one 0%, vars.$theme-primary-color 100%);
+        }
+    }
+
+    .review {
+        .start {
+            top: 0px;
+        }
+
+        .end {
+            bottom: 0px;
+        }
+    }
+
+    .footer {
+        .form-subcriber {
+            input {
+                background-color: vars.$theme-accent-two;
+            }
+        }
+
+        .link-list {
+
+            li {
+
+                a {
+                    color: vars.$theme-accent-one;
+                    font-size: vars.$font-small;
+                }
+            }
+        }
+
+        .social {
+
+            a {
+                background: vars.$theme-accent-three;
+            }
+        }
+    }
+}
+
+// scss custom color mode
+[data-bs-theme=auto] {
+    body {
+        background-color: vars.$theme-bg;
+    }
+
+    .heading {
+        color: vars.$theme-color-white;
+    }
+
+    .switch .dropdown button {
+        color: vars.$theme-primary-color;
+    }
+
+    .hero {
+        .bg {
+            &:before {
+                background: rgba(vars.$theme-secondary-color, 0.8);
+            }
+        }
+    }
+
+    .experience {
+        background: linear-gradient(180deg, rgba(vars.$theme-bg, 1) 0%, rgba(vars.$theme-accent-one, 1) 46%, rgba(vars.$theme-secondary-color, 1) 100%);
+
+    }
+
+    .faq {
+        background: linear-gradient(180deg, rgba(vars.$theme-bg, 1) 0%, rgba(vars.$theme-accent-one, 1) 46%, rgba(vars.$theme-secondary-color, 1) 100%);
+    }
+
+    .contact {
+
+        &:before {
+            background: rgba(vars.$theme-bg, 0.77);
+
+        }
+    }
+
+    .scrollup {
+        background-color: vars.$theme-accent-one;
+    }
+
+    .logo {
+        filter: brightness(200%);
+    }
+
+    .color-rev {
+        color: vars.$theme-color-white;
+    }
+}

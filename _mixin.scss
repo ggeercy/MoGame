@@ -1,0 +1,39 @@
+@use 'var' as vars;
+
+@mixin custom-btn-primary {
+  background-color: vars.$theme-primary-color;
+  color: vars.$theme-color-white;
+  min-width: 170px;
+  min-height: auto;
+  border: 0;
+}
+
+@mixin custom-btn-secondary {
+  background-color: vars.$theme-secondary-color;
+  color: vars.$theme-color-white;
+  min-width: 50px;
+  border-radius: 50%;
+
+  &:hover {
+    background-color: vars.$theme-primary-color;
+    color: vars.$theme-color-white;
+  }
+}
+
+@mixin theme-shadow {
+  box-shadow: vars.$theme-box-shadow;
+}
+
+@mixin custom-link {
+  background-color: vars.$theme-secondary-color;
+  color: vars.$theme-color-white;
+  min-width: 50px;
+  min-height: 50px;
+  border-radius: 50%;
+
+  &:hover {
+    background-color: transparent;
+    color: vars.$theme-secondary-color;
+    border: 2px solid vars.$theme-secondary-color;
+  }
+}

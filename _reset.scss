@@ -1,0 +1,42 @@
+@use 'var' as vars;
+@use 'mixin';
+
+* {
+  outline: none;
+}
+
+html,
+body,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  color: vars.$theme-accent-two;
+}
+
+a:hover,
+a:active,
+a:focus {
+  transition: all ease-in-out 0.3s;
+  color: vars.$theme-primary-color;
+
+}
+
+:focus-visible {
+  outline: none;
+}
+
+button:focus:not(:focus-visible) {
+  box-shadow: vars.$theme-box-shadow;
+}
+
+input::placeholder {
+  color: vars.$theme-secondary-color !important;
+}
